@@ -94,9 +94,11 @@ function App() {
               })}
               onBack={() => setSelected(null)} />
           ) : (
-            <Explorer items={OPPORTUNITIES} results={results} hasProfile={hasProfile} now={now}
-              onOpen={(id) => { setSelected(id); window.scrollTo({ top: 0 }); }} />
-            <ResearchCatalogue />
+            <>
+              <Explorer items={OPPORTUNITIES} results={results} hasProfile={hasProfile} now={now}
+                onOpen={(id) => { setSelected(id); window.scrollTo({ top: 0 }); }} />
+              <ResearchCatalogue />
+            </>
           )}
         </div>
       </main>
