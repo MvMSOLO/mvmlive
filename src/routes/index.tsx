@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { OPPORTUNITIES } from "@/data/opportunities";
-import { ResearchCatalogue } from "@/components/atlas/ResearchCatalogue";
 import { LANGS, type Profile } from "@/data/types";
 import { evaluate, type EligibilityResult } from "@/lib/eligibility";
 import { I18nProvider, useI18n } from "@/i18n/context";
 import { STRINGS, fmt } from "@/i18n/strings";
 import { ProfileForm } from "@/components/atlas/ProfileForm";
 import { Explorer } from "@/components/atlas/Explorer";
+import { ResearchCatalogue } from "@/components/atlas/ResearchCatalogue";
 import { OpportunityDetail } from "@/components/atlas/OpportunityDetail";
 import { answeredCount, formatDate } from "@/components/atlas/format";
 
@@ -15,9 +15,16 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "ATLAS ACCESS — Global opportunities. Clearly verified." },
-      { name: "description", content: "Check eligibility for student opportunities against quoted official organizer rules." },
+      {
+        name: "description",
+        content:
+          "Check eligibility for student opportunities against quoted official organizer rules.",
+      },
       { property: "og:title", content: "ATLAS ACCESS" },
-      { property: "og:description", content: "Eligibility checks backed by official source excerpts." },
+      {
+        property: "og:description",
+        content: "Eligibility checks backed by official source excerpts.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -51,27 +58,56 @@ function App() {
           <div className="min-w-0">
             <p className="font-mono text-sm font-semibold tracking-[0.2em]">ATLAS ACCESS</p>
           </div>
-          <div role="group" aria-label={t.languageLabel} className="flex shrink-0 gap-1 rounded-md border border-ink-foreground/20 p-0.5">
+          <div
+            role="group"
+            aria-label={t.languageLabel}
+            className="flex shrink-0 gap-1 rounded-md border border-ink-foreground/20 p-0.5"
+          >
             {LANGS.map((l) => (
-              <button key={l} type="button" lang={l} aria-pressed={lang === l} onClick={() => setLang(l)}
-                className="rounded px-2.5 py-1 text-xs font-medium uppercase aria-pressed:bg-ink-foreground aria-pressed:text-ink focus-visible:outline-2 focus-visible:outline-ring">
-                <span aria-hidden="true">{l}</span><span className="sr-only">{STRINGS[l].langName}</span>
+              <button
+                key={l}
+                type="button"
+                lang={l}
+                aria-pressed={lang === l}
+                onClick={() => setLang(l)}
+                className="rounded px-2.5 py-1 text-xs font-medium uppercase aria-pressed:bg-ink-foreground aria-pressed:text-ink focus-visible:outline-2 focus-visible:outline-ring"
+              >
+                <span aria-hidden="true">{l}</span>
+                <span className="sr-only">{STRINGS[l].langName}</span>
               </button>
             ))}
           </div>
         </div>
         {!opp && (
           <div className="mx-auto max-w-6xl px-5 pt-10 pb-14 sm:pt-16 sm:pb-20">
-            <p className="font-mono text-xs tracking-widest text-accent-soft uppercase">{t.tagline}</p>
-            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-[1.08] sm:text-6xl">{t.heroTitle}</h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-foreground/75">{t.heroBody}</p>
+            <p className="font-mono text-xs tracking-widest text-accent-soft uppercase">
+              {t.tagline}
+            </p>
+            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-[1.08] sm:text-6xl">
+              {t.heroTitle}
+            </h1>
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-foreground/75">
+              {t.heroBody}
+            </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#profile" className="rounded-md bg-ink-foreground px-5 py-3 text-sm font-semibold text-ink">{t.ctaCheck}</a>
-              <a href="#explorer" className="rounded-md border border-ink-foreground/30 px-5 py-3 text-sm font-semibold">{t.ctaBrowse}</a>
+              <a
+                href="#profile"
+                className="rounded-md bg-ink-foreground px-5 py-3 text-sm font-semibold text-ink"
+              >
+                {t.ctaCheck}
+              </a>
+              <a
+                href="#explorer"
+                className="rounded-md border border-ink-foreground/30 px-5 py-3 text-sm font-semibold"
+              >
+                {t.ctaBrowse}
+              </a>
             </div>
             <ol className="mt-12 grid gap-4 border-t border-ink-foreground/15 pt-6 text-sm text-ink-foreground/75 sm:grid-cols-3">
               {[t.how1, t.how2, t.how3].map((s, i) => (
-                <li key={s}><span className="font-mono text-accent-soft">0{i + 1}</span> {s}</li>
+                <li key={s}>
+                  <span className="font-mono text-accent-soft">0{i + 1}</span> {s}
+                </li>
               ))}
             </ol>
           </div>
@@ -86,17 +122,36 @@ function App() {
         </aside>
         <div className="min-w-0">
           {opp && result ? (
-            <OpportunityDetail opp={opp} result={result} profile={profile} hasProfile={hasProfile} now={now}
+            <OpportunityDetail
+              opp={opp}
+              result={result}
+              profile={profile}
+              hasProfile={hasProfile}
+              now={now}
               checklistDone={checklist[opp.id] ?? []}
-              onToggleChecklist={(id) => setChecklist((c) => {
-                const cur = c[opp.id] ?? [];
-                return { ...c, [opp.id]: cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id] };
-              })}
-              onBack={() => setSelected(null)} />
+              onToggleChecklist={(id) =>
+                setChecklist((c) => {
+                  const cur = c[opp.id] ?? [];
+                  return {
+                    ...c,
+                    [opp.id]: cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id],
+                  };
+                })
+              }
+              onBack={() => setSelected(null)}
+            />
           ) : (
             <>
-              <Explorer items={OPPORTUNITIES} results={results} hasProfile={hasProfile} now={now}
-                onOpen={(id) => { setSelected(id); window.scrollTo({ top: 0 }); }} />
+            <Explorer
+              items={OPPORTUNITIES}
+              results={results}
+              hasProfile={hasProfile}
+              now={now}
+              onOpen={(id) => {
+                setSelected(id);
+                window.scrollTo({ top: 0 });
+              }}
+            />
               <ResearchCatalogue />
             </>
           )}
