@@ -16,7 +16,8 @@ const en = {
   how2: "Each rule is matched against an excerpt from the official page.",
   how3: "Missing, ambiguous or outdated rules are flagged, not guessed.",
   profileTitle: "Your profile",
-  profilePrivacy: "Stays in this browser tab only. No name, email, phone or date of birth. Nothing is saved or sent.",
+  profilePrivacy:
+    "Stays in this browser tab only. No name, email, phone or date of birth. Nothing is saved or sent.",
   age: "Age (full years)",
   notSaid: "Not answered",
   country: "Citizenship",
@@ -25,7 +26,14 @@ const en = {
   languages: "Languages you can apply in",
   clearAnswers: "Clear answers",
   answered: "{n} of 5 answered",
-  countries: { UZ: "Uzbekistan", KZ: "Kazakhstan", KG: "Kyrgyzstan", TJ: "Tajikistan", TM: "Turkmenistan", OTHER: "Other country" },
+  countries: {
+    UZ: "Uzbekistan",
+    KZ: "Kazakhstan",
+    KG: "Kyrgyzstan",
+    TJ: "Tajikistan",
+    TM: "Turkmenistan",
+    OTHER: "Other country",
+  },
   stages: {
     grade8OrBelow: "Grade 8 or below",
     grade9: "Grade 9",
@@ -46,10 +54,22 @@ const en = {
   emptyBody: "Try clearing the search or filters.",
   clearFilters: "Clear filters",
   count: "{n} records",
-  types: { exchange: "Exchange programme", competition: "Competition", olympiad: "Olympiad", summerProgram: "Summer programme" },
-  deadlineStatus: { open: "Open", closed: "Closed", upcomingUnconfirmed: "Next cycle not announced" },
+  types: {
+    exchange: "Exchange programme",
+    competition: "Competition",
+    olympiad: "Olympiad",
+    summerProgram: "Summer programme",
+  },
+  deadlineStatus: {
+    open: "Open",
+    closed: "Closed",
+    upcomingUnconfirmed: "Next cycle not announced",
+  },
   cost: { free: "Free", fee: "Fee", mixed: "Free entry, optional costs", unknown: "Cost unclear" },
-  verification: { verified: "Official source checked", researchLead: "Research lead — not verified" },
+  verification: {
+    verified: "Official source checked",
+    researchLead: "Research lead — not verified",
+  },
   outcome: {
     eligible: "Eligible",
     notEligible: "Not eligible",
@@ -60,8 +80,10 @@ const en = {
   outcomeExplain: {
     eligible: "Every listed criterion matches an official rule.",
     notEligible: "At least one answer conflicts with an explicit official rule.",
-    needsReview: "At least one rule is missing, ambiguous or needs information ATLAS doesn't ask for.",
-    recheck: "The source is closed, outdated or contradictory. Rules can change for the next cycle — confirm on the official page.",
+    needsReview:
+      "At least one rule is missing, ambiguous or needs information ATLAS doesn't ask for.",
+    recheck:
+      "The source is closed, outdated or contradictory. Rules can change for the next cycle — confirm on the official page.",
     notEvaluated: "This record isn't verified, so it is excluded from eligibility checks.",
   },
   recheckReasons: {
@@ -70,7 +92,13 @@ const en = {
     conflict: "The official page contradicts itself.",
     stale: "This source was checked more than 120 days ago.",
   },
-  fields: { country: "Citizenship", age: "Age", stage: "Education stage", participation: "Participation", language: "Language" },
+  fields: {
+    country: "Citizenship",
+    age: "Age",
+    stage: "Education stage",
+    participation: "Participation",
+    language: "Language",
+  },
   criterionOutcome: { met: "Matches", notMet: "Does not match", needsReview: "Needs review" },
   reasons: {
     match: "Your answer matches the rule.",
@@ -119,12 +147,15 @@ const en = {
   feeWarning:
     "Never pay anyone who promises a guaranteed place. Discuss any fee with a parent or guardian and confirm it on the organizer's official page.",
   checklistTitle: "Application readiness",
-  checklistHint: "Your own to-do list. Ticks stay in this tab only. ATLAS never submits anything for you.",
+  checklistHint:
+    "Your own to-do list. Ticks stay in this tab only. ATLAS never submits anything for you.",
   progress: "{done} of {total} ready",
   viewDetails: "View evidence",
   fillProfile: "Answer the profile to see a result",
-  footer: "Records checked by hand on {date}. Only official organizer pages are used as evidence. Opportunity names belong to their organizers.",
-  competitorsNote: "Other services in the region list opportunities too; ATLAS focuses on showing why you do or don't qualify.",
+  footer:
+    "Records checked by hand on {date}. Only official organizer pages are used as evidence. Opportunity names belong to their organizers.",
+  competitorsNote:
+    "Other services in the region list opportunities too; ATLAS focuses on showing why you do or don't qualify.",
   noneOpen: "No curated record is currently open. Results below reflect the last published rules.",
 };
 
@@ -146,7 +177,8 @@ const uz: Strings = {
   how2: "Har bir qoida rasmiy sahifadagi iqtibos bilan solishtiriladi.",
   how3: "Yo'q, noaniq yoki eskirgan qoidalar taxmin qilinmaydi — belgilanadi.",
   profileTitle: "Profilingiz",
-  profilePrivacy: "Faqat shu brauzer oynasida qoladi. Ism, email, telefon yoki tug'ilgan sana so'ralmaydi. Hech narsa saqlanmaydi va yuborilmaydi.",
+  profilePrivacy:
+    "Faqat shu brauzer oynasida qoladi. Ism, email, telefon yoki tug'ilgan sana so'ralmaydi. Hech narsa saqlanmaydi va yuborilmaydi.",
   age: "Yosh (to'liq yil)",
   notSaid: "Javob berilmagan",
   country: "Fuqarolik",
@@ -155,7 +187,14 @@ const uz: Strings = {
   languages: "Ariza topshira oladigan tillaringiz",
   clearAnswers: "Javoblarni tozalash",
   answered: "5 tadan {n} tasiga javob berildi",
-  countries: { UZ: "O'zbekiston", KZ: "Qozog'iston", KG: "Qirg'iziston", TJ: "Tojikiston", TM: "Turkmaniston", OTHER: "Boshqa davlat" },
+  countries: {
+    UZ: "O'zbekiston",
+    KZ: "Qozog'iston",
+    KG: "Qirg'iziston",
+    TJ: "Tojikiston",
+    TM: "Turkmaniston",
+    OTHER: "Boshqa davlat",
+  },
   stages: {
     grade8OrBelow: "8-sinf yoki undan past",
     grade9: "9-sinf",
@@ -176,10 +215,27 @@ const uz: Strings = {
   emptyBody: "Qidiruv yoki filtrlarni tozalab ko'ring.",
   clearFilters: "Filtrlarni tozalash",
   count: "{n} ta yozuv",
-  types: { exchange: "Almashinuv dasturi", competition: "Tanlov", olympiad: "Olimpiada", summerProgram: "Yozgi dastur" },
-  deadlineStatus: { open: "Ochiq", closed: "Yopilgan", upcomingUnconfirmed: "Keyingi tanlov e'lon qilinmagan" },
-  cost: { free: "Bepul", fee: "Pullik", mixed: "Ishtirok bepul, ixtiyoriy xarajatlar bor", unknown: "Narxi noaniq" },
-  verification: { verified: "Rasmiy manba tekshirilgan", researchLead: "O'rganilayotgan manba — tasdiqlanmagan" },
+  types: {
+    exchange: "Almashinuv dasturi",
+    competition: "Tanlov",
+    olympiad: "Olimpiada",
+    summerProgram: "Yozgi dastur",
+  },
+  deadlineStatus: {
+    open: "Ochiq",
+    closed: "Yopilgan",
+    upcomingUnconfirmed: "Keyingi tanlov e'lon qilinmagan",
+  },
+  cost: {
+    free: "Bepul",
+    fee: "Pullik",
+    mixed: "Ishtirok bepul, ixtiyoriy xarajatlar bor",
+    unknown: "Narxi noaniq",
+  },
+  verification: {
+    verified: "Rasmiy manba tekshirilgan",
+    researchLead: "O'rganilayotgan manba — tasdiqlanmagan",
+  },
   outcome: {
     eligible: "Mos keladi",
     notEligible: "Mos kelmaydi",
@@ -190,8 +246,10 @@ const uz: Strings = {
   outcomeExplain: {
     eligible: "Barcha mezonlar rasmiy qoidalarga mos keladi.",
     notEligible: "Kamida bitta javobingiz aniq rasmiy qoidaga zid.",
-    needsReview: "Kamida bitta qoida yo'q, noaniq yoki ATLAS so'ramaydigan ma'lumotni talab qiladi.",
-    recheck: "Manba yopilgan, eskirgan yoki o'ziga zid. Keyingi tanlovda qoidalar o'zgarishi mumkin — rasmiy sahifada tasdiqlang.",
+    needsReview:
+      "Kamida bitta qoida yo'q, noaniq yoki ATLAS so'ramaydigan ma'lumotni talab qiladi.",
+    recheck:
+      "Manba yopilgan, eskirgan yoki o'ziga zid. Keyingi tanlovda qoidalar o'zgarishi mumkin — rasmiy sahifada tasdiqlang.",
     notEvaluated: "Bu yozuv tasdiqlanmagan, shuning uchun muvofiqlik tekshiruvida ishlatilmaydi.",
   },
   recheckReasons: {
@@ -200,7 +258,13 @@ const uz: Strings = {
     conflict: "Rasmiy sahifadagi ma'lumotlar bir-biriga zid.",
     stale: "Manba 120 kundan ko'proq vaqt oldin tekshirilgan.",
   },
-  fields: { country: "Fuqarolik", age: "Yosh", stage: "Ta'lim bosqichi", participation: "Ishtirok shakli", language: "Til" },
+  fields: {
+    country: "Fuqarolik",
+    age: "Yosh",
+    stage: "Ta'lim bosqichi",
+    participation: "Ishtirok shakli",
+    language: "Til",
+  },
   criterionOutcome: { met: "Mos", notMet: "Mos emas", needsReview: "Ko'rib chiqish kerak" },
   reasons: {
     match: "Javobingiz qoidaga mos.",
@@ -249,13 +313,17 @@ const uz: Strings = {
   feeWarning:
     "Joy kafolatini va'da qilgan hech kimga pul to'lamang. Har qanday to'lovni ota-onangiz yoki vasiyingiz bilan muhokama qiling va tashkilotchining rasmiy sahifasida tasdiqlang.",
   checklistTitle: "Arizaga tayyorgarlik",
-  checklistHint: "Shaxsiy vazifalar ro'yxatingiz. Belgilar faqat shu oynada qoladi. ATLAS siz uchun hech narsa topshirmaydi.",
+  checklistHint:
+    "Shaxsiy vazifalar ro'yxatingiz. Belgilar faqat shu oynada qoladi. ATLAS siz uchun hech narsa topshirmaydi.",
   progress: "{total} tadan {done} tasi tayyor",
   viewDetails: "Dalillarni ko'rish",
   fillProfile: "Natijani ko'rish uchun profilni to'ldiring",
-  footer: "Yozuvlar {date} kuni qo'lda tekshirilgan. Dalil sifatida faqat tashkilotchilarning rasmiy sahifalari ishlatiladi. Imkoniyat nomlari ularning tashkilotchilariga tegishli.",
-  competitorsNote: "Mintaqadagi boshqa xizmatlar ham imkoniyatlarni jamlaydi; ATLAS nima uchun mos kelishingiz yoki kelmasligingizni ko'rsatishga e'tibor qaratadi.",
-  noneOpen: "Hozircha birorta yozuv ochiq emas. Natijalar oxirgi e'lon qilingan qoidalarga asoslangan.",
+  footer:
+    "Yozuvlar {date} kuni qo'lda tekshirilgan. Dalil sifatida faqat tashkilotchilarning rasmiy sahifalari ishlatiladi. Imkoniyat nomlari ularning tashkilotchilariga tegishli.",
+  competitorsNote:
+    "Mintaqadagi boshqa xizmatlar ham imkoniyatlarni jamlaydi; ATLAS nima uchun mos kelishingiz yoki kelmasligingizni ko'rsatishga e'tibor qaratadi.",
+  noneOpen:
+    "Hozircha birorta yozuv ochiq emas. Natijalar oxirgi e'lon qilingan qoidalarga asoslangan.",
 };
 
 const ru: Strings = {
@@ -274,7 +342,8 @@ const ru: Strings = {
   how2: "Каждое правило сверяется с цитатой с официальной страницы.",
   how3: "Отсутствующие, неясные или устаревшие правила отмечаются, а не угадываются.",
   profileTitle: "Ваш профиль",
-  profilePrivacy: "Хранится только в этой вкладке. Без имени, email, телефона и даты рождения. Ничего не сохраняется и не отправляется.",
+  profilePrivacy:
+    "Хранится только в этой вкладке. Без имени, email, телефона и даты рождения. Ничего не сохраняется и не отправляется.",
   age: "Возраст (полных лет)",
   notSaid: "Нет ответа",
   country: "Гражданство",
@@ -283,7 +352,14 @@ const ru: Strings = {
   languages: "Языки, на которых вы можете подать заявку",
   clearAnswers: "Очистить ответы",
   answered: "Отвечено {n} из 5",
-  countries: { UZ: "Узбекистан", KZ: "Казахстан", KG: "Кыргызстан", TJ: "Таджикистан", TM: "Туркменистан", OTHER: "Другая страна" },
+  countries: {
+    UZ: "Узбекистан",
+    KZ: "Казахстан",
+    KG: "Кыргызстан",
+    TJ: "Таджикистан",
+    TM: "Туркменистан",
+    OTHER: "Другая страна",
+  },
   stages: {
     grade8OrBelow: "8 класс или младше",
     grade9: "9 класс",
@@ -304,10 +380,27 @@ const ru: Strings = {
   emptyBody: "Попробуйте очистить поиск или фильтры.",
   clearFilters: "Сбросить фильтры",
   count: "Записей: {n}",
-  types: { exchange: "Программа обмена", competition: "Конкурс", olympiad: "Олимпиада", summerProgram: "Летняя программа" },
-  deadlineStatus: { open: "Открыт", closed: "Закрыт", upcomingUnconfirmed: "Следующий цикл не объявлен" },
-  cost: { free: "Бесплатно", fee: "Платно", mixed: "Участие бесплатно, есть необязательные расходы", unknown: "Стоимость неясна" },
-  verification: { verified: "Официальный источник проверен", researchLead: "Источник изучается — не проверен" },
+  types: {
+    exchange: "Программа обмена",
+    competition: "Конкурс",
+    olympiad: "Олимпиада",
+    summerProgram: "Летняя программа",
+  },
+  deadlineStatus: {
+    open: "Открыт",
+    closed: "Закрыт",
+    upcomingUnconfirmed: "Следующий цикл не объявлен",
+  },
+  cost: {
+    free: "Бесплатно",
+    fee: "Платно",
+    mixed: "Участие бесплатно, есть необязательные расходы",
+    unknown: "Стоимость неясна",
+  },
+  verification: {
+    verified: "Официальный источник проверен",
+    researchLead: "Источник изучается — не проверен",
+  },
   outcome: {
     eligible: "Подходит",
     notEligible: "Не подходит",
@@ -318,8 +411,10 @@ const ru: Strings = {
   outcomeExplain: {
     eligible: "Все критерии соответствуют официальным правилам.",
     notEligible: "Хотя бы один ответ противоречит явному официальному правилу.",
-    needsReview: "Хотя бы одно правило отсутствует, неясно или требует данных, которые ATLAS не спрашивает.",
-    recheck: "Источник закрыт, устарел или противоречив. В следующем цикле правила могут измениться — уточните на официальной странице.",
+    needsReview:
+      "Хотя бы одно правило отсутствует, неясно или требует данных, которые ATLAS не спрашивает.",
+    recheck:
+      "Источник закрыт, устарел или противоречив. В следующем цикле правила могут измениться — уточните на официальной странице.",
     notEvaluated: "Запись не проверена, поэтому не участвует в проверке.",
   },
   recheckReasons: {
@@ -328,8 +423,18 @@ const ru: Strings = {
     conflict: "Официальная страница противоречит сама себе.",
     stale: "Источник проверялся более 120 дней назад.",
   },
-  fields: { country: "Гражданство", age: "Возраст", stage: "Ступень обучения", participation: "Формат участия", language: "Язык" },
-  criterionOutcome: { met: "Соответствует", notMet: "Не соответствует", needsReview: "Требует проверки" },
+  fields: {
+    country: "Гражданство",
+    age: "Возраст",
+    stage: "Ступень обучения",
+    participation: "Формат участия",
+    language: "Язык",
+  },
+  criterionOutcome: {
+    met: "Соответствует",
+    notMet: "Не соответствует",
+    needsReview: "Требует проверки",
+  },
   reasons: {
     match: "Ваш ответ соответствует правилу.",
     mismatch: "Ваш ответ противоречит правилу.",
@@ -377,13 +482,17 @@ const ru: Strings = {
   feeWarning:
     "Никогда не платите тем, кто обещает гарантированное место. Обсудите любую оплату с родителем или опекуном и проверьте её на официальной странице организатора.",
   checklistTitle: "Готовность к заявке",
-  checklistHint: "Ваш личный список дел. Отметки хранятся только в этой вкладке. ATLAS ничего не подаёт за вас.",
+  checklistHint:
+    "Ваш личный список дел. Отметки хранятся только в этой вкладке. ATLAS ничего не подаёт за вас.",
   progress: "Готово {done} из {total}",
   viewDetails: "Смотреть доказательства",
   fillProfile: "Заполните профиль, чтобы увидеть результат",
-  footer: "Записи проверены вручную {date}. Доказательствами служат только официальные страницы организаторов. Названия принадлежат их организаторам.",
-  competitorsNote: "Другие сервисы в регионе тоже собирают возможности; ATLAS показывает, почему вы подходите или нет.",
-  noneOpen: "Сейчас ни одна запись не открыта. Результаты основаны на последних опубликованных правилах.",
+  footer:
+    "Записи проверены вручную {date}. Доказательствами служат только официальные страницы организаторов. Названия принадлежат их организаторам.",
+  competitorsNote:
+    "Другие сервисы в регионе тоже собирают возможности; ATLAS показывает, почему вы подходите или нет.",
+  noneOpen:
+    "Сейчас ни одна запись не открыта. Результаты основаны на последних опубликованных правилах.",
 };
 
 export const STRINGS: Record<LangCode, Strings> = { uz, en, ru };

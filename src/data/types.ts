@@ -5,13 +5,7 @@ export type CountryCode = "UZ" | "KZ" | "KG" | "TJ" | "TM" | "OTHER";
 export const COUNTRIES: readonly CountryCode[] = ["UZ", "KZ", "KG", "TJ", "TM", "OTHER"];
 
 export type EducationStage =
-  | "grade8OrBelow"
-  | "grade9"
-  | "grade10"
-  | "grade11"
-  | "lyceum1"
-  | "lyceum2"
-  | "graduated";
+  "grade8OrBelow" | "grade9" | "grade10" | "grade11" | "lyceum1" | "lyceum2" | "graduated";
 export const STAGES: readonly EducationStage[] = [
   "grade8OrBelow",
   "grade9",

@@ -1,12 +1,4 @@
-import {
-  COUNTRIES,
-  LANGS,
-  STAGES,
-  type CountryCode,
-  type EducationStage,
-  type Participation,
-  type Profile,
-} from "@/data/types";
+import { COUNTRIES, LANGS, STAGES, type CountryCode, type EducationStage, type Participation, type Profile } from "@/data/types";
 import { useI18n } from "@/i18n/context";
 import { fmt } from "@/i18n/strings";
 import { answeredCount } from "./format";
@@ -16,13 +8,7 @@ const AGES = Array.from({ length: 11 }, (_, i) => i + 11); // 11–21
 const selectCls =
   "mt-1.5 block w-full rounded-md border border-input bg-card px-3 py-2.5 text-sm text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
 
-export function ProfileForm({
-  profile,
-  onChange,
-}: {
-  profile: Profile;
-  onChange: (p: Profile) => void;
-}) {
+export function ProfileForm({ profile, onChange }: { profile: Profile; onChange: (p: Profile) => void }) {
   const { t } = useI18n();
   const set = (patch: Partial<Profile>) => onChange({ ...profile, ...patch });
   const without = <K extends keyof Profile>(k: K): Profile => {
@@ -32,12 +18,7 @@ export function ProfileForm({
   };
 
   return (
-    <form
-      id="profile"
-      aria-labelledby="profile-title"
-      className="space-y-5"
-      onSubmit={(e) => e.preventDefault()}
-    >
+    <form id="profile" aria-labelledby="profile-title" className="space-y-5" onSubmit={(e) => e.preventDefault()}>
       <div>
         <h2 id="profile-title" className="font-display text-2xl text-foreground">
           {t.profileTitle}
@@ -53,9 +34,7 @@ export function ProfileForm({
         <select
           className={selectCls}
           value={profile.age ?? ""}
-          onChange={(e) =>
-            e.target.value ? set({ age: Number(e.target.value) }) : onChange(without("age"))
-          }
+          onChange={(e) => (e.target.value ? set({ age: Number(e.target.value) }) : onChange(without("age")))}
         >
           <option value="">{t.notSaid}</option>
           {AGES.map((a) => (
@@ -72,9 +51,7 @@ export function ProfileForm({
           className={selectCls}
           value={profile.country ?? ""}
           onChange={(e) =>
-            e.target.value
-              ? set({ country: e.target.value as CountryCode })
-              : onChange(without("country"))
+            e.target.value ? set({ country: e.target.value as CountryCode }) : onChange(without("country"))
           }
         >
           <option value="">{t.notSaid}</option>
@@ -92,9 +69,7 @@ export function ProfileForm({
           className={selectCls}
           value={profile.stage ?? ""}
           onChange={(e) =>
-            e.target.value
-              ? set({ stage: e.target.value as EducationStage })
-              : onChange(without("stage"))
+            e.target.value ? set({ stage: e.target.value as EducationStage }) : onChange(without("stage"))
           }
         >
           <option value="">{t.notSaid}</option>
@@ -142,11 +117,7 @@ export function ProfileForm({
                   type="checkbox"
                   checked={on}
                   onChange={() =>
-                    set({
-                      languages: on
-                        ? profile.languages.filter((x) => x !== l)
-                        : [...profile.languages, l],
-                    })
+                    set({ languages: on ? profile.languages.filter((x) => x !== l) : [...profile.languages, l] })
                   }
                   className="accent-primary"
                 />
