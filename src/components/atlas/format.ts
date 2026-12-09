@@ -43,7 +43,13 @@ export function answerText(field: CriterionField, p: Profile, t: Strings): strin
 }
 
 export function answeredCount(p: Profile): number {
-  return [p.age !== undefined, !!p.country, !!p.stage, !!p.participation, p.languages.length > 0].filter(Boolean).length;
+  return [
+    p.age !== undefined,
+    !!p.country,
+    !!p.stage,
+    !!p.participation,
+    p.languages.length > 0,
+  ].filter(Boolean).length;
 }
 
 export function formatDate(iso: string, lang: string): string {

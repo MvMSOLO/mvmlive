@@ -39,13 +39,18 @@ export function Explorer({ items, results, hasProfile, now, onOpen }: Props) {
         <h2 id="explorer-title" className="font-display text-2xl">
           {t.explorerTitle}
         </h2>
-        <span className="font-mono text-xs text-muted-foreground">{fmt(t.count, { n: filtered.length })}</span>
+        <span className="font-mono text-xs text-muted-foreground">
+          {fmt(t.count, { n: filtered.length })}
+        </span>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto_auto]">
         <label className="relative block">
           <span className="sr-only">{t.search}</span>
-          <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+          <Search
+            className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
+            aria-hidden="true"
+          />
           <input
             type="search"
             value={q}
@@ -56,8 +61,15 @@ export function Explorer({ items, results, hasProfile, now, onOpen }: Props) {
         </label>
         <label className="text-xs font-medium text-muted-foreground">
           <span className="sr-only sm:not-sr-only sm:mb-1 sm:block">{t.filterType}</span>
-          <select aria-label={t.filterType} value={type} onChange={(e) => setType(e.target.value as OpportunityType | "")} className={`${fieldCls} w-full text-foreground`}>
-            <option value="">{t.filterType}: {t.all}</option>
+          <select
+            aria-label={t.filterType}
+            value={type}
+            onChange={(e) => setType(e.target.value as OpportunityType | "")}
+            className={`${fieldCls} w-full text-foreground`}
+          >
+            <option value="">
+              {t.filterType}: {t.all}
+            </option>
             {types.map((ty) => (
               <option key={ty} value={ty}>
                 {t.types[ty]}
@@ -67,8 +79,15 @@ export function Explorer({ items, results, hasProfile, now, onOpen }: Props) {
         </label>
         <label className="text-xs font-medium text-muted-foreground">
           <span className="sr-only sm:not-sr-only sm:mb-1 sm:block">{t.filterDeadline}</span>
-          <select aria-label={t.filterDeadline} value={ds} onChange={(e) => setDs(e.target.value as DeadlineStatus | "")} className={`${fieldCls} w-full text-foreground`}>
-            <option value="">{t.filterDeadline}: {t.all}</option>
+          <select
+            aria-label={t.filterDeadline}
+            value={ds}
+            onChange={(e) => setDs(e.target.value as DeadlineStatus | "")}
+            className={`${fieldCls} w-full text-foreground`}
+          >
+            <option value="">
+              {t.filterDeadline}: {t.all}
+            </option>
             {(["open", "closed", "upcomingUnconfirmed"] as DeadlineStatus[]).map((s) => (
               <option key={s} value={s}>
                 {t.deadlineStatus[s]}
@@ -78,7 +97,11 @@ export function Explorer({ items, results, hasProfile, now, onOpen }: Props) {
         </label>
       </div>
 
-      {noneOpen && <p className="rounded-md border border-recheck/25 bg-recheck/8 px-4 py-3 text-sm text-foreground">{t.noneOpen}</p>}
+      {noneOpen && (
+        <p className="rounded-md border border-recheck/25 bg-recheck/8 px-4 py-3 text-sm text-foreground">
+          {t.noneOpen}
+        </p>
+      )}
 
       {filtered.length === 0 ? (
         <div className="rounded-lg border border-dashed border-border px-6 py-12 text-center">
@@ -105,10 +128,22 @@ export function Explorer({ items, results, hasProfile, now, onOpen }: Props) {
               <li key={o.id}>
                 <article className="group rounded-lg border border-border bg-card p-5 transition-shadow hover:shadow-card sm:p-6">
                   <div className="flex flex-wrap items-center gap-2 text-xs">
-                    <span className="font-mono tracking-wide text-muted-foreground uppercase">{t.types[o.type]}</span>
-                    <span aria-hidden="true" className="text-border">/</span>
-                    <span className={status === "open" ? "font-semibold text-ok" : "text-muted-foreground"}>{t.deadlineStatus[status]}</span>
-                    <span aria-hidden="true" className="text-border">/</span>
+                    <span className="font-mono tracking-wide text-muted-foreground uppercase">
+                      {t.types[o.type]}
+                    </span>
+                    <span aria-hidden="true" className="text-border">
+                      /
+                    </span>
+                    <span
+                      className={
+                        status === "open" ? "font-semibold text-ok" : "text-muted-foreground"
+                      }
+                    >
+                      {t.deadlineStatus[status]}
+                    </span>
+                    <span aria-hidden="true" className="text-border">
+                      /
+                    </span>
                     <span className="text-muted-foreground">{t.cost[o.cost.status]}</span>
                   </div>
                   <h3 className="mt-3 font-display text-xl leading-snug">{o.title}</h3>
