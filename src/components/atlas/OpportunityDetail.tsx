@@ -35,7 +35,10 @@ function EvidenceBlock({ ev }: { ev: Evidence }) {
   const { t, lang } = useI18n();
   return (
     <figure className="space-y-2">
-      <blockquote lang="en" className="border-l-2 border-accent pl-3 font-serif text-[0.95rem] leading-relaxed italic">
+      <blockquote
+        lang="en"
+        className="border-l-2 border-accent pl-3 font-serif text-[0.95rem] leading-relaxed italic"
+      >
         “{ev.excerpt}”
       </blockquote>
       <figcaption className="space-y-1 text-xs text-muted-foreground">
@@ -51,7 +54,16 @@ function EvidenceBlock({ ev }: { ev: Evidence }) {
   );
 }
 
-export function OpportunityDetail({ opp, result, profile, hasProfile, now, checklistDone, onToggleChecklist, onBack }: Props) {
+export function OpportunityDetail({
+  opp,
+  result,
+  profile,
+  hasProfile,
+  now,
+  checklistDone,
+  onToggleChecklist,
+  onBack,
+}: Props) {
   const { t, lang } = useI18n();
   const status = deadlineStatus(opp, now);
   const byId = (id: string) => opp.evidence.find((e) => e.id === id);
@@ -72,7 +84,11 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
         <p className="font-mono text-xs tracking-wide text-muted-foreground uppercase">
           {t.types[opp.type]} · {t.verification[opp.verification]}
         </p>
-        <h2 id="detail-title" tabIndex={-1} className="font-display text-3xl leading-tight outline-none sm:text-4xl">
+        <h2
+          id="detail-title"
+          tabIndex={-1}
+          className="font-display text-3xl leading-tight outline-none sm:text-4xl"
+        >
           {opp.title}
         </h2>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
@@ -81,10 +97,17 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
         </div>
       </header>
 
-      <section aria-label={t.outcome[result.outcome]} className="rounded-lg border border-border bg-card p-5 sm:p-6">
+      <section
+        aria-label={t.outcome[result.outcome]}
+        className="rounded-lg border border-border bg-card p-5 sm:p-6"
+      >
         {hasProfile ? (
           <>
-            <OutcomeBadge outcome={result.outcome} label={t.outcome[result.outcome]} className="px-3 py-1.5 text-sm" />
+            <OutcomeBadge
+              outcome={result.outcome}
+              label={t.outcome[result.outcome]}
+              className="px-3 py-1.5 text-sm"
+            />
             <p className="mt-3 text-sm leading-relaxed">{t.outcomeExplain[result.outcome]}</p>
             {result.recheckReasons.length > 0 && (
               <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-muted-foreground">
@@ -97,7 +120,9 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
         ) : (
           <p className="text-sm text-muted-foreground">{t.fillProfile}</p>
         )}
-        <p className="mt-4 border-t border-border pt-3 text-xs text-muted-foreground">{t.disclaimer}</p>
+        <p className="mt-4 border-t border-border pt-3 text-xs text-muted-foreground">
+          {t.disclaimer}
+        </p>
       </section>
 
       <dl className="grid gap-px overflow-hidden rounded-lg border border-border bg-border text-sm sm:grid-cols-2">
@@ -121,7 +146,10 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
 
       {opp.cost.status !== "free" && (
         <p className="flex gap-2 rounded-md border border-review/40 bg-review/10 px-4 py-3 text-sm">
-          <AlertTriangle className="mt-0.5 size-4 shrink-0 text-review-foreground" aria-hidden="true" />
+          <AlertTriangle
+            className="mt-0.5 size-4 shrink-0 text-review-foreground"
+            aria-hidden="true"
+          />
           {t.feeWarning}
         </p>
       )}
@@ -137,17 +165,29 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
           <table className="w-full min-w-[760px] border-collapse text-left text-sm">
             <thead className="bg-secondary text-xs tracking-wide text-muted-foreground uppercase">
               <tr>
-                <th scope="col" className="px-4 py-3 font-medium">{t.colCriterion}</th>
-                <th scope="col" className="px-4 py-3 font-medium">{t.colRequirement}</th>
-                <th scope="col" className="px-4 py-3 font-medium">{t.colAnswer}</th>
-                <th scope="col" className="px-4 py-3 font-medium">{t.colOutcome}</th>
-                <th scope="col" className="w-[38%] px-4 py-3 font-medium">{t.colEvidence}</th>
+                <th scope="col" className="px-4 py-3 font-medium">
+                  {t.colCriterion}
+                </th>
+                <th scope="col" className="px-4 py-3 font-medium">
+                  {t.colRequirement}
+                </th>
+                <th scope="col" className="px-4 py-3 font-medium">
+                  {t.colAnswer}
+                </th>
+                <th scope="col" className="px-4 py-3 font-medium">
+                  {t.colOutcome}
+                </th>
+                <th scope="col" className="w-[38%] px-4 py-3 font-medium">
+                  {t.colEvidence}
+                </th>
               </tr>
             </thead>
             <tbody>
               {result.criteria.map((r) => (
                 <tr key={r.criterion.field} className="border-t border-border align-top">
-                  <th scope="row" className="px-4 py-4 font-semibold">{t.fields[r.criterion.field]}</th>
+                  <th scope="row" className="px-4 py-4 font-semibold">
+                    {t.fields[r.criterion.field]}
+                  </th>
                   <td className="px-4 py-4">{requirementText(r.criterion.rule, t)}</td>
                   <td className="px-4 py-4">{answerText(r.criterion.field, profile, t)}</td>
                   <td className="space-y-2 px-4 py-4">
@@ -155,7 +195,11 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
                     <p className="text-xs text-muted-foreground">{t.reasons[r.reason]}</p>
                   </td>
                   <td className="space-y-3 px-4 py-4">
-                    {r.evidence ? <EvidenceBlock ev={r.evidence} /> : <p className="text-xs text-muted-foreground">{t.noExcerpt}</p>}
+                    {r.evidence ? (
+                      <EvidenceBlock ev={r.evidence} />
+                    ) : (
+                      <p className="text-xs text-muted-foreground">{t.noExcerpt}</p>
+                    )}
                     {r.criterion.ambiguity && (
                       <p className="rounded bg-review/10 px-2 py-1.5 text-xs">
                         <span className="font-semibold">{t.uncertainty}: </span>
@@ -171,8 +215,13 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
       </section>
 
       {opp.sourceConflict && (
-        <section aria-labelledby="conflict-title" className="space-y-3 rounded-lg border border-recheck/30 bg-recheck/6 p-5">
-          <h3 id="conflict-title" className="font-display text-xl">{t.conflictTitle}</h3>
+        <section
+          aria-labelledby="conflict-title"
+          className="space-y-3 rounded-lg border border-recheck/30 bg-recheck/6 p-5"
+        >
+          <h3 id="conflict-title" className="font-display text-xl">
+            {t.conflictTitle}
+          </h3>
           <p className="text-sm">{opp.sourceConflict.note[lang]}</p>
           <div className="grid gap-4 sm:grid-cols-2">
             {opp.sourceConflict.evidenceIds.map((id) => {
@@ -184,7 +233,9 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
       )}
 
       <section aria-labelledby="other-ev-title" className="space-y-3">
-        <h3 id="other-ev-title" className="font-display text-xl">{t.otherEvidence}</h3>
+        <h3 id="other-ev-title" className="font-display text-xl">
+          {t.otherEvidence}
+        </h3>
         <div className="grid gap-5 rounded-lg border border-border bg-card p-5 sm:grid-cols-2">
           {otherIds.map((id) => {
             const ev = byId(id);
@@ -194,7 +245,9 @@ export function OpportunityDetail({ opp, result, profile, hasProfile, now, check
       </section>
 
       <section aria-labelledby="notes-title" className="rounded-lg border border-border p-5">
-        <h3 id="notes-title" className="text-sm font-semibold">{t.notesTitle}</h3>
+        <h3 id="notes-title" className="text-sm font-semibold">
+          {t.notesTitle}
+        </h3>
         <p className="mt-1 text-sm text-muted-foreground">{opp.notes[lang]}</p>
       </section>
 

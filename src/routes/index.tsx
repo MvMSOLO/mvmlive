@@ -142,16 +142,16 @@ function App() {
             />
           ) : (
             <>
-            <Explorer
-              items={OPPORTUNITIES}
-              results={results}
-              hasProfile={hasProfile}
-              now={now}
-              onOpen={(id) => {
-                setSelected(id);
-                window.scrollTo({ top: 0 });
-              }}
-            />
+              <Explorer
+                items={OPPORTUNITIES}
+                results={results}
+                hasProfile={hasProfile}
+                now={now}
+                onOpen={(id) => {
+                  setSelected(id);
+                  window.scrollTo({ top: 0 });
+                }}
+              />
               <ResearchCatalogue />
             </>
           )}

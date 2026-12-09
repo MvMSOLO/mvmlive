@@ -56,7 +56,11 @@ export const OPPORTUNITIES: Opportunity[] = [
         ru: "На официальной странице указано, что участие бесплатное.",
       },
     },
-    countrySummary: { uz: "Faqat O'zbekiston fuqarolari", en: "Citizens of Uzbekistan only", ru: "Только граждане Узбекистана" },
+    countrySummary: {
+      uz: "Faqat O'zbekiston fuqarolari",
+      en: "Citizens of Uzbekistan only",
+      ru: "Только граждане Узбекистана",
+    },
     ageGradeSummary: {
       uz: "2026–27: 2009-yil 15-iyul – 2010-yil 31-dekabr oralig'ida tug'ilgan; 9–10-sinf yoki litsey/kollej 1-kurs",
       en: "2026–27: born 15 Jul 2009 – 31 Dec 2010; grade 9–10 or 1st year of lyceum/college",
@@ -91,24 +95,38 @@ export const OPPORTUNITIES: Opportunity[] = [
       { field: "language", rule: { field: "language", anyOf: ["en"] }, evidenceId: "flex-english" },
     ],
     evidence: [
-      { id: "flex-citizen", field: "country", excerpt: "Be a citizen of Uzbekistan and able to receive an international passport in Uzbekistan", ...EMBASSY_FLEX },
-      { id: "flex-born", field: "age", excerpt: "Be born between July 15, 2009 – December 31, 2010", ...EMBASSY_FLEX },
+      {
+        id: "flex-citizen",
+        field: "country",
+        excerpt:
+          "Be a citizen of Uzbekistan and able to receive an international passport in Uzbekistan",
+        ...EMBASSY_FLEX,
+      },
+      {
+        id: "flex-born",
+        field: "age",
+        excerpt: "Be born between July 15, 2009 – December 31, 2010",
+        ...EMBASSY_FLEX,
+      },
       {
         id: "flex-grade",
         field: "stage",
-        excerpt: "Be enrolled in a secondary school in the 9th or 10th grade, or in the 1st year of a lyceum or college at the time of application",
+        excerpt:
+          "Be enrolled in a secondary school in the 9th or 10th grade, or in the 1st year of a lyceum or college at the time of application",
         ...EMBASSY_FLEX,
       },
       {
         id: "flex-english",
         field: "language",
-        excerpt: "Have previously studied English and demonstrate English language ability at the time of registration",
+        excerpt:
+          "Have previously studied English and demonstrate English language ability at the time of registration",
         ...EMBASSY_FLEX,
       },
       {
         id: "flex-cost",
         field: "cost",
-        excerpt: "The scholarship is merit-based and open, at no cost, to applicants who meet the requirements below.",
+        excerpt:
+          "The scholarship is merit-based and open, at no cost, to applicants who meet the requirements below.",
         ...EMBASSY_FLEX,
       },
       {
@@ -125,7 +143,8 @@ export const OPPORTUNITIES: Opportunity[] = [
       {
         id: "flex-monitor",
         field: "cycle",
-        excerpt: "Monitor FLEX Uzbekistan's social media for program announcements, including current eligibility requirements and dates.",
+        excerpt:
+          "Monitor FLEX Uzbekistan's social media for program announcements, including current eligibility requirements and dates.",
         ...AC_UZ_FLEX,
       },
     ],
@@ -135,11 +154,46 @@ export const OPPORTUNITIES: Opportunity[] = [
       ru: "Официальные требования также включают успеваемость «good» и выше и соответствие визовым требованиям США — ATLAS их не спрашивает и не проверяет.",
     },
     checklist: [
-      { id: "next-cycle", label: { uz: "Keyingi tanlov sanalarini American Councils Uzbekistan rasmiy sahifasida tekshirdim", en: "Checked next-cycle dates on the official American Councils Uzbekistan page", ru: "Проверил(а) даты следующего конкурса на официальной странице American Councils Uzbekistan" } },
-      { id: "guardian", label: { uz: "Ota-onam yoki vasiyim bilan dasturni muhokama qildim", en: "Discussed the programme with a parent or guardian", ru: "Обсудил(а) программу с родителем или опекуном" } },
-      { id: "passport", label: { uz: "Xalqaro pasport olish imkoniyatini oilam bilan aniqladim", en: "Confirmed with my family that I can get an international passport", ru: "Уточнил(а) с семьёй возможность получить загранпаспорт" } },
-      { id: "english", label: { uz: "Ingliz tili testiga tayyorgarlik rejasini tuzdim", en: "Made a study plan for the English test", ru: "Составил(а) план подготовки к тесту по английскому" } },
-      { id: "essays", label: { uz: "1-bosqichdagi uchta esse savoliga javob tayyorlashni boshladim", en: "Started preparing for the three Round 1 essay questions", ru: "Начал(а) готовиться к трём эссе первого тура" } },
+      {
+        id: "next-cycle",
+        label: {
+          uz: "Keyingi tanlov sanalarini American Councils Uzbekistan rasmiy sahifasida tekshirdim",
+          en: "Checked next-cycle dates on the official American Councils Uzbekistan page",
+          ru: "Проверил(а) даты следующего конкурса на официальной странице American Councils Uzbekistan",
+        },
+      },
+      {
+        id: "guardian",
+        label: {
+          uz: "Ota-onam yoki vasiyim bilan dasturni muhokama qildim",
+          en: "Discussed the programme with a parent or guardian",
+          ru: "Обсудил(а) программу с родителем или опекуном",
+        },
+      },
+      {
+        id: "passport",
+        label: {
+          uz: "Xalqaro pasport olish imkoniyatini oilam bilan aniqladim",
+          en: "Confirmed with my family that I can get an international passport",
+          ru: "Уточнил(а) с семьёй возможность получить загранпаспорт",
+        },
+      },
+      {
+        id: "english",
+        label: {
+          uz: "Ingliz tili testiga tayyorgarlik rejasini tuzdim",
+          en: "Made a study plan for the English test",
+          ru: "Составил(а) план подготовки к тесту по английскому",
+        },
+      },
+      {
+        id: "essays",
+        label: {
+          uz: "1-bosqichdagi uchta esse savoliga javob tayyorlashni boshladim",
+          en: "Started preparing for the three Round 1 essay questions",
+          ru: "Начал(а) готовиться к трём эссе первого тура",
+        },
+      },
     ],
   },
   {
@@ -179,35 +233,81 @@ export const OPPORTUNITIES: Opportunity[] = [
     },
     criteria: [
       { field: "country", rule: { field: "country", allowed: "any" }, evidenceId: "jli-country" },
-      { field: "age", rule: { field: "age", maxAgeExclusive: 19, dateBased: true }, evidenceId: "jli-age" },
-      { field: "participation", rule: { field: "participation", allowed: ["individual"] }, evidenceId: "jli-individual" },
+      {
+        field: "age",
+        rule: { field: "age", maxAgeExclusive: 19, dateBased: true },
+        evidenceId: "jli-age",
+      },
+      {
+        field: "participation",
+        rule: { field: "participation", allowed: ["individual"] },
+        evidenceId: "jli-individual",
+      },
       { field: "language", rule: { field: "language", anyOf: ["en"] }, evidenceId: "jli-english" },
     ],
     evidence: [
-      { id: "jli-country", field: "country", excerpt: "Entry to the John Locke Institute Essay Competition 2026 is open to students from any country.", ...JLI },
+      {
+        id: "jli-country",
+        field: "country",
+        excerpt:
+          "Entry to the John Locke Institute Essay Competition 2026 is open to students from any country.",
+        ...JLI,
+      },
       {
         id: "jli-age",
         field: "age",
-        excerpt: "You must be under 19 years old as of the regular submission deadline (31 May, 2026). If you turn 19 on 1 June 2026 or later, you are eligible to compete.",
+        excerpt:
+          "You must be under 19 years old as of the regular submission deadline (31 May, 2026). If you turn 19 on 1 June 2026 or later, you are eligible to compete.",
         ...JLI,
       },
-      { id: "jli-individual", field: "participation", excerpt: "No. Each submitted essay must be entirely the work of a single individual.", ...JLI },
-      { id: "jli-english", field: "language", excerpt: "No. Only essays written in English will be considered.", ...JLI },
+      {
+        id: "jli-individual",
+        field: "participation",
+        excerpt: "No. Each submitted essay must be entirely the work of a single individual.",
+        ...JLI,
+      },
+      {
+        id: "jli-english",
+        field: "language",
+        excerpt: "No. Only essays written in English will be considered.",
+        ...JLI,
+      },
       { id: "jli-free", field: "cost", excerpt: "Entry is free.", ...JLI },
-      { id: "jli-late-fee", field: "cost", excerpt: "Late registration deadline ($10): 30 April, 2026, 23:59 GMT.", ...JLI },
+      {
+        id: "jli-late-fee",
+        field: "cost",
+        excerpt: "Late registration deadline ($10): 30 April, 2026, 23:59 GMT.",
+        ...JLI,
+      },
       {
         id: "jli-dinner",
         field: "cost",
-        excerpt: "Unlike the competition itself, the academic conference and awards dinner are not free. Please be aware that nobody is required to attend either the academic conference or the prize ceremony.",
+        excerpt:
+          "Unlike the competition itself, the academic conference and awards dinner are not free. Please be aware that nobody is required to attend either the academic conference or the prize ceremony.",
         ...JLI,
       },
-      { id: "jli-deadline", field: "deadline", excerpt: "Submission deadline: 31 May, 2026, 23:59 GMT", ...JLI },
-      { id: "jli-closed", field: "cycle", excerpt: "Registration for the 2026 Global Essay Prize is now closed.", ...JLI },
-      { id: "jli-open", field: "cycle", excerpt: "Registration for the 2026 Global Essay Prize is now open.", ...JLI },
+      {
+        id: "jli-deadline",
+        field: "deadline",
+        excerpt: "Submission deadline: 31 May, 2026, 23:59 GMT",
+        ...JLI,
+      },
+      {
+        id: "jli-closed",
+        field: "cycle",
+        excerpt: "Registration for the 2026 Global Essay Prize is now closed.",
+        ...JLI,
+      },
+      {
+        id: "jli-open",
+        field: "cycle",
+        excerpt: "Registration for the 2026 Global Essay Prize is now open.",
+        ...JLI,
+      },
     ],
     sourceConflict: {
       note: {
-        uz: "Bitta sahifada ro'yxatdan o'tish ham \"yopilgan\", ham \"ochiq\" deb yozilgan.",
+        uz: 'Bitta sahifada ro\'yxatdan o\'tish ham "yopilgan", ham "ochiq" deb yozilgan.',
         en: "The same page says registration is both “now closed” and “now open”.",
         ru: "На одной странице регистрация указана и как «закрыта», и как «открыта».",
       },
@@ -219,11 +319,46 @@ export const OPPORTUNITIES: Opportunity[] = [
       ru: "Для участников младше 18 лет требуется согласие родителя или опекуна.",
     },
     checklist: [
-      { id: "dates", label: { uz: "2027 sanalarini rasmiy saytda tekshirdim", en: "Checked 2027 dates on the official site", ru: "Проверил(а) даты 2027 на официальном сайте" } },
-      { id: "consent", label: { uz: "Ota-onam yoki vasiyimdan rozilik haqida gaplashdim", en: "Talked with a parent or guardian about consent", ru: "Обсудил(а) согласие с родителем или опекуном" } },
-      { id: "question", label: { uz: "Bitta yo'nalish va bitta savolni tanladim", en: "Chose one category and one question", ru: "Выбрал(а) одну категорию и один вопрос" } },
-      { id: "limit", label: { uz: "Esse 2000 so'zdan oshmasligini tekshirdim", en: "Checked my essay stays within 2,000 words", ru: "Проверил(а), что эссе не длиннее 2000 слов" } },
-      { id: "fees", label: { uz: "Har qanday to'lovni vasiyim bilan rasmiy sahifa orqali aniqladim", en: "Checked any fee with my guardian on the official page", ru: "Уточнил(а) любые платежи с опекуном на официальной странице" } },
+      {
+        id: "dates",
+        label: {
+          uz: "2027 sanalarini rasmiy saytda tekshirdim",
+          en: "Checked 2027 dates on the official site",
+          ru: "Проверил(а) даты 2027 на официальном сайте",
+        },
+      },
+      {
+        id: "consent",
+        label: {
+          uz: "Ota-onam yoki vasiyimdan rozilik haqida gaplashdim",
+          en: "Talked with a parent or guardian about consent",
+          ru: "Обсудил(а) согласие с родителем или опекуном",
+        },
+      },
+      {
+        id: "question",
+        label: {
+          uz: "Bitta yo'nalish va bitta savolni tanladim",
+          en: "Chose one category and one question",
+          ru: "Выбрал(а) одну категорию и один вопрос",
+        },
+      },
+      {
+        id: "limit",
+        label: {
+          uz: "Esse 2000 so'zdan oshmasligini tekshirdim",
+          en: "Checked my essay stays within 2,000 words",
+          ru: "Проверил(а), что эссе не длиннее 2000 слов",
+        },
+      },
+      {
+        id: "fees",
+        label: {
+          uz: "Har qanday to'lovni vasiyim bilan rasmiy sahifa orqali aniqladim",
+          en: "Checked any fee with my guardian on the official page",
+          ru: "Уточнил(а) любые платежи с опекуном на официальной странице",
+        },
+      },
     ],
   },
 ];
